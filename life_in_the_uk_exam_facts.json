@@ -1,0 +1,48 @@
+{
+  "dataset": "UK History Key Dates & Civic Numbers Quick-Reference (2027)",
+  "license": "CC-BY-4.0",
+  "reviewed_at": "2026-12-26",
+  "disclaimer": "Independent educational reference compiled from public historical, geographic, and civic facts. Not affiliated with or endorsed by the UK Home Office, GOV.UK, or TSO.",
+  "source_guide": "https://lifeukpracticetest.com/important-dates",
+  "official_booking_url": "https://www.gov.uk/life-in-the-uk-test",
+  "exam_format": {
+    "questions": 24,
+    "time_limit_minutes": 45,
+    "pass_mark_correct": 18,
+    "pass_mark_percent": 75,
+    "official_fee_gbp": 50,
+    "minimum_advance_booking_days": 3,
+    "retake_wait_days": 7,
+    "age_requirement": "18-64 (unless exempt)",
+    "urn_expires": false,
+    "handbook_edition": "3rd Edition (Life in the United Kingdom: A Guide for New Residents)"
+  },
+  "emergency_and_civic_numbers": {
+    "emergency": "999 (or 112)",
+    "non_emergency_police": "101",
+    "nhs_urgent_medical_advice": "111"
+  },
+  "legal_differences": {
+    "england_wales_ni": {
+      "jury_size": 12,
+      "criminal_responsibility_age": 10,
+      "jury_service_age_england_wales": "18-75",
+      "serious_criminal_court": "Crown Court"
+    },
+    "scotland": {
+      "jury_size": 15,
+      "criminal_prosecution_age": 12,
+      "traditional_verdicts": ["Guilty", "Not Guilty", "Not Proven (historic; reform passed)"],
+      "serious_criminal_court": "High Court of Justiciary"
+    }
+  },
+  "parliament_and_taxes": {
+    "commons_mps": 650,
+    "scottish_parliament_msps": 129,
+    "ni_assembly_mlas": 90,
+    "max_general_election_interval_years": 5,
+    "vat_standard_rate_percent": 20,
+    "national_parks_gb": 15,
+    "london_summer_olympics_years": [1908, 1948, 2012]
+  }
+}
